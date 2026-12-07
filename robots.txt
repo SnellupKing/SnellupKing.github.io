@@ -1,0 +1,6 @@
+# EasyFood - every page may be crawled, by search engines and AI crawlers
+# alike (GPTBot, ClaudeBot, PerplexityBot, Google-Extended, ...).
+User-agent: *
+Allow: /
+
+Sitemap: https://snellupking.github.io/sitemap.xml

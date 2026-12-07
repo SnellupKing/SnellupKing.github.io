@@ -1,0 +1,17 @@
+# EasyFood
+
+> EasyFood is a free meal planner web app: a recipe library with per-ingredient nutrition, a weekly meal planner, and a shopping list built automatically from the planned meals. It needs no account, works offline once opened, installs on iPhone and Android via "Add to Home Screen", and can be shared with a household so the plan and shopping list sync between phones.
+
+## Key facts
+
+- Price: free, no ads, no subscription.
+- Platforms: any modern browser; installable as a web app (PWA) on iPhone, Android and desktop.
+- Account: none needed. Data stays on the device; household sharing uses an invite code.
+- Nutrition: calories, protein, carbs, fat, fibre and more per meal and per day, from Open Food Facts, USDA FoodData Central and a built-in list of common foods.
+- Features: weekly planner (breakfast, lunch, dinner, snacks), swipe-to-plan, shopping list grouped per shop, recipe import from a link or pasted text, barcode scanning, cook mode, nutrition coach with tips, daily targets per person.
+
+## Pages
+
+- [About EasyFood](https://snellupking.github.io/about/): what the app does, how to install it, FAQ
+- [Open the app](https://snellupking.github.io/): the app itself (needs JavaScript)
+- [iPhone setup](https://snellupking.github.io/iphone-setup.html): adding EasyFood to an iPhone home screen and joining a household

@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#16a34a" />
+    <title>EasyFood – free meal planner, shopping list and nutrition tracker</title>
+    <meta
+      name="description"
+      content="EasyFood is a free meal planner app: plan your week, get a shopping list built from your meals, and see calories, protein and other nutrients per day. Works offline, no account needed, share with your household."
+    />
+    <link rel="canonical" href="https://snellupking.github.io/about/" />
+    <link rel="icon" type="image/png" href="/favicon-32.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="EasyFood" />
+    <meta property="og:title" content="EasyFood – free meal planner, shopping list and nutrition tracker" />
+    <meta
+      property="og:description"
+      content="Plan your week, get a shopping list built from your meals, and track nutrients. Free, works offline, shareable with your household."
+    />
+    <meta property="og:url" content="https://snellupking.github.io/about/" />
+    <meta property="og:image" content="https://snellupking.github.io/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebApplication",
+            "@id": "https://snellupking.github.io/#app",
+            "name": "EasyFood",
+            "url": "https://snellupking.github.io/",
+            "applicationCategory": "LifestyleApplication",
+            "applicationSubCategory": "Meal planner",
+            "operatingSystem": "Any (web browser), Android, iPhone",
+            "browserRequirements": "Requires JavaScript",
+            "description": "Free meal planner with a recipe library, weekly planner, automatic shopping list and per-ingredient nutrition tracking. Works offline and can be shared with a household.",
+            "image": "https://snellupking.github.io/icon-512.png",
+            "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
+            "featureList": [
+              "Weekly meal planner with breakfast, lunch, dinner and snacks",
+              "Shopping list generated from planned meals, grouped per shop",
+              "Calories, protein, carbs, fat and fibre per meal and per day",
+              "Import recipes from a website link or pasted text",
+              "Barcode scanning for packaged foods",
+              "Household sharing with live sync",
+              "Works offline as an installable web app"
+            ]
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Is EasyFood free?",
+                "acceptedAnswer": { "@type": "Answer", "text": "Yes. EasyFood is completely free, with no ads and no subscription." }
+              },
+              {
+                "@type": "Question",
+                "name": "Do I need an account?",
+                "acceptedAnswer": { "@type": "Answer", "text": "No. Your recipes, plan and shopping list are stored on your own device. To share with your household you create a household and send an invite code – still no email or password needed." }
+              },
+              {
+                "@type": "Question",
+                "name": "Does EasyFood work on iPhone and Android?",
+                "acceptedAnswer": { "@type": "Answer", "text": "Yes. Open https://snellupking.github.io/ in your phone's browser and add it to your home screen. It then opens like an app and keeps working without an internet connection." }
+              },
+              {
+                "@type": "Question",
+                "name": "Where does the nutrition data come from?",
+                "acceptedAnswer": { "@type": "Answer", "text": "Nutrition values are calculated per ingredient, using Open Food Facts and USDA FoodData Central plus a built-in list of common foods." }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+
+    <style>
+      :root {
+        --bg: #f6f7f5;
+        --card: #ffffff;
+        --text: #1c1f1a;
+        --muted: #5d6458;
+        --border: #e2e5df;
+        --green: #15803d;
+        --green-soft: #e7f6ec;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #121411;
+          --card: #1b1e19;
+          --text: #eef0ec;
+          --muted: #a3aa9d;
+          --border: #2c3029;
+          --green: #22c55e;
+          --green-soft: #17301f;
+        }
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--text);
+        font: 16px/1.6 system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+      }
+      main { max-width: 760px; margin: 0 auto; padding: 32px 20px 56px; }
+      header { display: flex; align-items: center; gap: 14px; }
+      header img { width: 56px; height: 56px; border-radius: 14px; }
+      h1 { font-size: clamp(1.8rem, 5vw, 2.4rem); line-height: 1.15; margin: 28px 0 12px; }
+      h2 { font-size: 1.3rem; margin: 40px 0 12px; }
+      h3 { font-size: 1.05rem; margin: 0 0 4px; }
+      p { margin: 0 0 12px; }
+      .lead { font-size: 1.15rem; color: var(--muted); }
+      .cta {
+        display: inline-block;
+        margin: 12px 0 4px;
+        padding: 12px 22px;
+        border-radius: 999px;
+        background: var(--green);
+        color: #fff;
+        font-weight: 600;
+        text-decoration: none;
+      }
+      .small { font-size: 0.9rem; color: var(--muted); }
+      .grid { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+      .card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 16px; }
+      .card p { margin: 0; color: var(--muted); font-size: 0.95rem; }
+      ol { padding-left: 20px; }
+      li { margin-bottom: 6px; }
+      details { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 12px 16px; margin-bottom: 8px; }
+      summary { cursor: pointer; font-weight: 600; }
+      details p { margin: 8px 0 0; color: var(--muted); }
+      a { color: var(--green); }
+      footer { margin-top: 48px; font-size: 0.85rem; color: var(--muted); }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <img src="/icon-192.png" alt="EasyFood logo" width="56" height="56" />
+        <strong style="font-size: 1.3rem">EasyFood</strong>
+      </header>
+
+      <h1>Free meal planner, shopping list and nutrition tracker</h1>
+      <p class="lead">
+        Plan what you'll eat this week, get the shopping list made for you, and see whether you hit your protein
+        and calorie targets. Free, no account, works offline, and you can share it with the people you live with.
+      </p>
+      <a class="cta" href="/">Open EasyFood</a>
+      <p class="small">Runs in your browser on any phone or computer. No download or sign-up.</p>
+
+      <h2>What you can do with EasyFood</h2>
+      <div class="grid">
+        <section class="card">
+          <h3>Plan your week</h3>
+          <p>Put meals on breakfast, lunch, dinner or snacks for each day, or swipe through recipes to fill the week quickly.</p>
+        </section>
+        <section class="card">
+          <h3>Automatic shopping list</h3>
+          <p>Every ingredient from the planned meals is added up into one list, grouped per shop, with what you already have taken off.</p>
+        </section>
+        <section class="card">
+          <h3>Nutrition per meal and day</h3>
+          <p>Calories, protein, carbs, fat, fibre and more, calculated from each ingredient. Set daily targets per person.</p>
+        </section>
+        <section class="card">
+          <h3>Recipe library</h3>
+          <p>Start with ready-made recipes, write your own, or import one from a recipe website link or pasted text.</p>
+        </section>
+        <section class="card">
+          <h3>Nutrition coach</h3>
+          <p>Get tips on what is missing from your week and which meals would help you reach your targets.</p>
+        </section>
+        <section class="card">
+          <h3>Share with your household</h3>
+          <p>Invite your partner or housemates with a code. The plan and shopping list stay in sync on everyone's phone.</p>
+        </section>
+        <section class="card">
+          <h3>Cook mode</h3>
+          <p>Step-by-step instructions with ingredient amounts scaled to the number of servings.</p>
+        </section>
+        <section class="card">
+          <h3>Barcode scanner</h3>
+          <p>Scan packaged food to add it with its nutrition values straight from the label data.</p>
+        </section>
+        <section class="card">
+          <h3>Works offline</h3>
+          <p>After the first visit EasyFood opens without internet, which is handy in a supermarket with bad reception.</p>
+        </section>
+      </div>
+
+      <h2>Install it on your phone</h2>
+      <ol>
+        <li>Open <a href="/">snellupking.github.io</a> on your phone.</li>
+        <li><strong>iPhone:</strong> in Safari tap Share → <em>Add to Home Screen</em> (<a href="/iphone-setup.html">step-by-step help</a>).</li>
+        <li><strong>Android:</strong> in Chrome tap the ⋮ menu → <em>Install app</em> or <em>Add to Home screen</em>.</li>
+      </ol>
+      <p>EasyFood then opens from your home screen like any other app.</p>
+
+      <h2>Questions</h2>
+      <details>
+        <summary>Is EasyFood free?</summary>
+        <p>Yes. EasyFood is completely free, with no ads and no subscription.</p>
+      </details>
+      <details>
+        <summary>Do I need an account?</summary>
+        <p>
+          No. Your recipes, plan and shopping list are stored on your own device. To share with your household you
+          create a household and send an invite code. You still don't need an email or password.
+        </p>
+      </details>
+      <details>
+        <summary>Does it work on iPhone and Android?</summary>
+        <p>
+          Yes. Open the site in your phone's browser and add it to your home screen. It then opens like an app and
+          keeps working without an internet connection.
+        </p>
+      </details>
+      <details>
+        <summary>Where does the nutrition data come from?</summary>
+        <p>
+          Values are calculated per ingredient, using
+          <a href="https://world.openfoodfacts.org/">Open Food Facts</a>,
+          <a href="https://fdc.nal.usda.gov/">USDA FoodData Central</a> and a built-in list of common foods.
+        </p>
+      </details>
+
+      <p style="margin-top: 32px"><a class="cta" href="/">Start planning meals</a></p>
+
+      <footer>EasyFood is a free hobby project.</footer>
+    </main>
+  </body>
+</html>
